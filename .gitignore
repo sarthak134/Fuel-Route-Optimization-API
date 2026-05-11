@@ -1,0 +1,40 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Database
+db.sqlite3
+*.db
+*.sqlite3
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data files (optional - remove if you need to share sample data)
+*.xlsx
+*.csv
+*.xls
+fuel-prices-for-be*
+
+# Django
+*.log
+staticfiles/
+media/
+
+# macOS
+.DS_Store
+
+# Python package files
+pip-log.txt
+pip-delete-this-directory.txt
